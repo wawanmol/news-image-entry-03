@@ -5,17 +5,16 @@
 [![reward](https://make.fun/badge/news-image-20261203/wawanmol/news-image-entry-03/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 A one-page newspaper front page summing up **Thursday, 3 December 2026** in
-a single 1024x1024 PNG: 33 verified stories across 7 regions — 3 leads, 11
-illustrated cards, 19 one-line briefs — plus a six-figure numbers band drawn
+a single 1024x1024 PNG: 31 verified stories across 7 regions — 3 leads, 11
+illustrated cards, 17 one-line briefs — plus a six-figure numbers band drawn
 only from those stories.
 
 Every story was checked against news first reported on 3 December 2026
-(Reuters, AP, BBC, AFP, CNN, Copernicus, The Hindu, Al Jazeera) and
+(Reuters, AP, BBC, AFP, CNN, NICE) and
 headlines are paraphrased in our own words; the day's biggest stories are
-Kim Jong Un leaving Beijing after his first state visit in 44 years,
+Kim Jong Un heading home after his first state visit in 44 years,
 India's Rajya Sabha vote on delimitation and the women's quota, and
-November becoming the first month ever to average more than 2°C above
-pre-industrial temperatures.
+NICE backing Wegovy for serious fatty liver disease.
 
 ## How it is built
 
